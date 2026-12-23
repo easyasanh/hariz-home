@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>hariz.co.uk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #111312;
+        --pine: #14453a;
+        --paper: #f4ebd9;
+        --ochre: #e59f3c;
+        --ink: #111312;
+        --muted: #a3b3ab;
+      }
+      * { box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+        background-color: #14453a;
+        background-image: radial-gradient(rgba(0,0,0,0.085) 1px, transparent 0);
+        background-size: 7px 7px;
+        color: var(--paper);
+        font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        min-height: 100vh;
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 3.5rem 1.5rem 3rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .kicker {
+        display: inline-block;
+        align-self: flex-start;
+        background: var(--ink);
+        color: var(--ochre);
+        padding: 5px 12px;
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        border-radius: 3px;
+        box-shadow: 4px 4px 0 rgba(0,0,0,0.28);
+        margin-bottom: 1rem;
+      }
+      h1 {
+        margin: 0 0 0.65rem;
+        font-size: clamp(2.6rem, 7vw, 4.2rem);
+        font-weight: 900;
+        letter-spacing: -0.02em;
+        line-height: 1.02;
+        text-shadow: 4px 4px 0 var(--ink);
+      }
+      .lead {
+        margin: 0 0 2.4rem;
+        font-size: 1.1rem;
+        color: #d4e0d9;
+        max-width: 520px;
+        line-height: 1.5;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.25rem;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 1.1rem;
+        text-decoration: none;
+        background: var(--paper);
+        color: var(--ink);
+        border: 3px solid var(--ink);
+        border-radius: 4px;
+        padding: 1.6rem 1.5rem;
+        box-shadow: 6px 6px 0 rgba(0,0,0,0.32);
+        transition: transform 0.14s ease, border-color 0.14s ease;
+      }
+      .card:hover {
+        transform: translateY(-3px);
+        border-color: var(--ochre);
+      }
+      .tag {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 900;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        padding: 3px 8px;
+        border-radius: 3px;
+        background: var(--ink);
+        color: var(--ochre);
+        margin-bottom: 0.7rem;
+      }
+      .card.alt .tag {
+        background: #2c6e5d;
+        color: var(--paper);
+      }
+      .card h2 {
+        margin: 0 0 0.45rem;
+        font-size: 1.55rem;
+        font-weight: 900;
+        letter-spacing: -0.01em;
+      }
+      .card p {
+        margin: 0;
+        font-size: 0.96rem;
+        color: #49524d;
+        line-height: 1.45;
+      }
+      .cta {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 0.9rem;
+        border-top: 2px solid rgba(17,19,18,0.12);
+        font-weight: 800;
+        font-size: 0.9rem;
+      }
+      .domain {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.82rem;
+        color: #55605a;
+      }
+      footer {
+        margin-top: 2.75rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+      footer a {
+        color: var(--paper);
+        text-decoration: none;
+        font-weight: 700;
+        border-bottom: 1px solid rgba(244,235,217,0.35);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <div class="kicker">hariz.co.uk</div>
+      <h1>Hariz’s Corner.</h1>
+      <p class="lead">A small hub for my side projects, living-room games, and experiments.</p>
+
+      <div class="grid">
+        <a class="card" href="https://boardroomarcade.com">
+          <div>
+            <span class="tag">Multiplayer Games</span>
+            <h2>Boardroom Games</h2>
+            <p>12 living-room multiplayer games for your main screen and phones — Hitster, Wavelength, Just One, BombSquad, VibeCheck, and more.</p>
+          </div>
+          <div class="cta">
+            <span class="domain">boardroomarcade.com</span>
+            <span>Open →</span>
+          </div>
+        </a>
+
+        <a class="card alt" href="https://oliveyou.hariz.co.uk">
+          <div>
+            <span class="tag">Project</span>
+            <h2>Olive You</h2>
+            <p>Visit the Olive You web project hosted on hariz.co.uk.</p>
+          </div>
+          <div class="cta">
+            <span class="domain">oliveyou.hariz.co.uk</span>
+            <span>Open →</span>
+          </div>
+        </a>
+      </div>
+
+      <footer>
+        <span>© Hariz</span>
+        <a href="https://github.com/easyasanh" target="_blank" rel="noreferrer">github.com/easyasanh →</a>
+      </footer>
+    </main>
+  </body>
+</html>
